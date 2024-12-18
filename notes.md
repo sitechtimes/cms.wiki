@@ -1,0 +1,1 @@
+- `npm run build` into `npm run generate` into `npm run start` is not a true combo. you need to use `http-server dist/ -p PORT` (nuxt's start hates dots in the url)
